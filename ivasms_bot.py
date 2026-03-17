@@ -16,13 +16,13 @@ from telegram.ext import (
 # =============================================
 #              CONFIG
 # =============================================
-BOT_TOKEN = "8609781731:AAEZzctHzmLndplCWf0XhuY9RyJvRoTLAfk"
-ADMIN_ID = 1984916365
-CHANNEL_USERNAME = "@alwaysrvice24hours"
-CHANNEL_LINK = "https://t.me/alwaysrvice24hours"
+BOT_TOKEN = "8280327644:AAHFUBlCTqq7zFIkU0o3cikZypO409_ygl0"
+ADMIN_ID = 5824720843
+CHANNEL_USERNAME = "@darkpias"
+CHANNEL_LINK = "https://t.me/darkpias"
 
-IVASMS_EMAIL = "shovosrb168@gmail.com"
-IVASMS_PASSWORD = "Shuvo.99@@"
+IVASMS_EMAIL = "pias404@yahoo.com"
+IVASMS_PASSWORD = "Dark##113452@@"
 IVASMS_BASE = "https://www.ivasms.com"
 
 logging.basicConfig(level=logging.INFO)
